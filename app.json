@@ -1,12 +1,12 @@
 {
   "expo": {
-    "name": "fate-mobile-expo",
-    "slug": "fate-mobile-expo",
+    "name": "Fate Insight",
+    "slug": "fate-mobile",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "fatemobileexpo",
-    "userInterfaceStyle": "automatic",
+    "scheme": "fateinsight",
+    "userInterfaceStyle": "light",
     "ios": {
       "icon": "./assets/expo.icon"
     },
@@ -34,7 +34,8 @@
             "imageWidth": 76
           }
         }
-      ]
+      ],
+      "expo-secure-store"
     ],
     "experiments": {
       "typedRoutes": true,
